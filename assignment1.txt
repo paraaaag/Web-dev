@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Personal Details</title>
+</head>
+
+<body>
+
+    <h1><b>My Profile</b></h1>
+
+    <p><b>Name:</b> Vishwajit Sadashiv Hajare</p>
+
+    <p><i>Email:</i> vishwjithajare1@gmail.com</p>
+
+    <p><u>Address:</u> Pune, India</p>
+
+    <p><strong>Hobby:</strong> Playing Ground Games</p>
+
+</body>
+
+</html>

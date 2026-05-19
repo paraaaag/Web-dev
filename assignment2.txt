@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Image & Table</title>
+</head>
+
+<body>
+
+    <h2>My Page</h2>
+
+    <img src="sample.jpg" alt="Sample Image" width="200">
+
+    <p>Visit <a href="https://www.google.com">Google</a></p>
+
+    <table border="2">
+
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+
+        <tr>
+            <td>Vishwajit</td>
+            <td>20</td>
+            <td>CS</td>
+        </tr>
+
+        <tr>
+            <td>Neel</td>
+            <td>20</td>
+            <td>CS</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Practical 12</title>
+</head>
+
+<body>
+
+<?php
+
+$numbers = array(10, 20, 30, 40);
+
+echo "<h2>Numbers:</h2>";
+
+foreach ($numbers as $num) {
+
+    echo $num . "<br>";
+}
+
+?>
+
+</body>
+
+</html>
